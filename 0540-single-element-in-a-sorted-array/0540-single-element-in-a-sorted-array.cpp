@@ -4,12 +4,12 @@ public:
               if(high == low){
                 return nums[low];
               }
-            if(nums[0]!= nums[1]){
-                return nums[0];
-            }
-            if(nums[high]!= nums[high-1]){
-                return nums[high];
-            }
+            // if(nums[0]!= nums[1]){
+            //     return nums[0];
+            // }
+            // if(nums[high]!= nums[high-1]){
+            //     return nums[high];
+            // }
              while(high>low){
                 int mid = low + (high - low)/2;
                    
