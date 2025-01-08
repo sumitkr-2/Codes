@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/sumitkr-2/Codes/tree/master/0004-median-of-two-sorted-arrays) |
 | [0031-next-permutation](https://github.com/sumitkr-2/Codes/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/sumitkr-2/Codes/tree/master/0033-search-in-rotated-sorted-array) |
+| [0046-permutations](https://github.com/sumitkr-2/Codes/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/sumitkr-2/Codes/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/sumitkr-2/Codes/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/sumitkr-2/Codes/tree/master/0073-set-matrix-zeroes) |
@@ -75,4 +76,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sumitkr-2/Codes/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sumitkr-2/Codes/tree/master/0540-single-element-in-a-sorted-array) |
 | [0792-binary-search](https://github.com/sumitkr-2/Codes/tree/master/0792-binary-search) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/sumitkr-2/Codes/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
