@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sumitkr-2/Codes/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sumitkr-2/Codes/tree/master/0540-single-element-in-a-sorted-array) |
 | [0792-binary-search](https://github.com/sumitkr-2/Codes/tree/master/0792-binary-search) |
+| [1335-maximum-candies-allocated-to-k-children](https://github.com/sumitkr-2/Codes/tree/master/1335-maximum-candies-allocated-to-k-children) |
 | [1364-tuple-with-same-product](https://github.com/sumitkr-2/Codes/tree/master/1364-tuple-with-same-product) |
 | [2551-apply-operations-to-an-array](https://github.com/sumitkr-2/Codes/tree/master/2551-apply-operations-to-an-array) |
 ## Hash Table
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sumitkr-2/Codes/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sumitkr-2/Codes/tree/master/0540-single-element-in-a-sorted-array) |
 | [0792-binary-search](https://github.com/sumitkr-2/Codes/tree/master/0792-binary-search) |
+| [1335-maximum-candies-allocated-to-k-children](https://github.com/sumitkr-2/Codes/tree/master/1335-maximum-candies-allocated-to-k-children) |
 ## Backtracking
 |  |
 | ------- |
